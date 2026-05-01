@@ -1,0 +1,40 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StreamHub.API", "StreamHub.API\StreamHub.API.csproj", "{F5695435-FD65-4DB5-8322-4E5BE138EF2D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StreamHub.Application", "StreamHub.Application\StreamHub.Application.csproj", "{CF37EB27-E16C-421C-A627-C60429989435}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StreamHub.Domain", "StreamHub.Domain\StreamHub.Domain.csproj", "{098A4417-BD11-402E-8D37-8849EC1707DF}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StreamHub.Infrastructure", "StreamHub.Infrastructure\StreamHub.Infrastructure.csproj", "{7BFE98A1-5DCA-4A1B-9167-BCEA138F74CA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F5695435-FD65-4DB5-8322-4E5BE138EF2D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F5695435-FD65-4DB5-8322-4E5BE138EF2D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F5695435-FD65-4DB5-8322-4E5BE138EF2D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F5695435-FD65-4DB5-8322-4E5BE138EF2D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{CF37EB27-E16C-421C-A627-C60429989435}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CF37EB27-E16C-421C-A627-C60429989435}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CF37EB27-E16C-421C-A627-C60429989435}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CF37EB27-E16C-421C-A627-C60429989435}.Release|Any CPU.Build.0 = Release|Any CPU
+		{098A4417-BD11-402E-8D37-8849EC1707DF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{098A4417-BD11-402E-8D37-8849EC1707DF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{098A4417-BD11-402E-8D37-8849EC1707DF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{098A4417-BD11-402E-8D37-8849EC1707DF}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7BFE98A1-5DCA-4A1B-9167-BCEA138F74CA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7BFE98A1-5DCA-4A1B-9167-BCEA138F74CA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7BFE98A1-5DCA-4A1B-9167-BCEA138F74CA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7BFE98A1-5DCA-4A1B-9167-BCEA138F74CA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
