@@ -1,0 +1,41 @@
+services:
+  streamhub-api:
+    build:
+      context: .
+      dockerfile: docker/dev.Dockerfile
+    container_name: streamhub-api
+    working_dir: /app
+    volumes:
+      - .:/app
+    environment:
+      - ASPNETCORE_ENVIRONMENT=Development
+      - ASPNETCORE_URLS=http://+:8080
+    command: dotnet run --project StreamHub.API --urls http://0.0.0.0:8080
+    ports:
+      - "8080:8080"
+    networks:
+      - streamhub-network
+    depends_on:
+      - streamhub-db
+
+  streamhub-db:
+    image: postgres:16
+    container_name: streamhub-db
+    restart: always
+    environment:
+      - POSTGRES_USER=streamhub_user
+      - POSTGRES_PASSWORD=streamhub_password
+      - POSTGRES_DB=streamhub_db
+    ports:
+      - "5432:5432"
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    networks:
+      - streamhub-network
+
+volumes:
+  db-data:
+
+networks:
+  streamhub-network:
+    driver: bridge
